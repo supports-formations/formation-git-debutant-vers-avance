@@ -1,0 +1,3 @@
+[submodule "formation-git-debutant-vers-avance-test-submodule-01"]
+	path = formation-git-debutant-vers-avance-test-submodule-01
+	url = https://github.com/supports-formations/formation-git-debutant-vers-avance-test-submodule-01.git
