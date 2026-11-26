@@ -1,0 +1,22 @@
+══════════════════════════════════════════════════════════
+   LA TOUR D'OMBRE
+══════════════════════════════════════════════════════════
+Mira, l'apprentie archiviste du Royaume, a été enlevée par
+le sorcier Malvor. Il la retient au sommet de la Tour d'Ombre.
+
+Cette Tour, c'est ce dépôt Git. Chaque salle est une branche,
+chaque épreuve se résout avec une commande Git, chaque objet
+magique est un fichier de l'inventaire/ que tu dois conquérir.
+
+Les gardiens ne se battent pas à l'épée : ils se vainquent en
+fusionnant leur branche (git merge --no-ff boss/NOM)... mais
+seulement si ton inventaire contient ce qu'il faut.
+
+  ./jeu carte           : la carte et ta progression
+  ./jeu quete 1.1       : lire une épreuve
+  ./jeu indice 1.1      : un indice
+  ./jeu check           : valider ce que tu as fait
+  ./jeu repondre 1.1 X  : donner une réponse écrite
+  ./jeu scene ID        : déclencher une scène quand c'est demandé
+
+Commence par : ./jeu quete 1.1

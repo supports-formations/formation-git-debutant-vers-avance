@@ -1,0 +1,12 @@
+LA TOUR D'OMBRE : escape game Git
+=================================
+Prérequis : Git 2.30 ou plus récent, Python 3 (aucun autre outil).
+
+1. Place ce dossier où tu veux, puis entre dans la tour :
+     cd tour
+2. Lance le jeu :
+     ./jeu start
+3. Première épreuve :
+     ./jeu quete 1.1
+
+Ne supprime pas les dossiers voisins de tour/ (citadelle.git, grimoire.git, jeu-moteur) : ils font partie du jeu.
